@@ -1,0 +1,28 @@
+CompileFlags:
+  CompilationDatabase: build/
+  Add:
+    - -std=c11
+    - -Iinclude
+    - -Ilib/stb
+    # Suppress warnings from fetched/vendored headers
+    - -Wno-everything
+
+Diagnostics:
+  UnusedIncludes: Strict
+
+InlayHints:
+  Enabled: true
+  ParameterNames: true
+  DeducedTypes: true
+
+Index:
+  Background: Build
+
+---
+If:
+  PathMatch: "src/platform/.*\\.m"
+CompileFlags:
+  Add:
+    - -fobjc-arc
+    - -x
+    - objective-c

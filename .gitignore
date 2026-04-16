@@ -1,0 +1,101 @@
+# ── Build output ──────────────────────────────────────────────────────────
+build/
+build-*/
+out/
+cmake-build-*/
+
+# CMake / clangd generated files
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+*.cbp
+
+# clangd index
+.cache/
+.clangd-cache/
+
+# ── macOS junk ────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# Finder Quick Look
+*.qlc
+
+# ── Editors / IDEs ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+.zed/
+.vim/
+.swp
+*.swp
+*.swo
+*~
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.hmap
+*.ipa
+
+# ── Compiled artifacts ────────────────────────────────────────────────────
+*.o
+*.obj
+*.lo
+*.a
+*.la
+*.so
+*.so.*
+*.dylib
+*.bundle
+*.framework/
+
+# ── App bundle output ─────────────────────────────────────────────────────
+SafiFiles.app/
+*.dSYM/
+*.dmg
+*.pkg
+
+# ── Python (if any tooling/scripts get added) ─────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── Logs / temp ───────────────────────────────────────────────────────────
+*.log
+*.tmp
+.tmp/
+core
+core.*
+
+# ── Local config / secrets ────────────────────────────────────────────────
+*.local
+.env
+.env.*
+secrets/
+
+# ── Bundled binary fonts (re-fetched / copied at build time) ──────────────
+resources/fonts/*.ttf
+resources/fonts/*.otf
+
+# ── Plan / memory scratch ─────────────────────────────────────────────────
+.plan
+.notes/
