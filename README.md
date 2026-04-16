@@ -92,10 +92,6 @@ Next priorities:
 4. Built-in terminal emulator (local + SSH)
 5. Quick Look and the preview panel
 
-## License
-
-Add your license here (e.g., MIT, Apache 2.0).
-
 ## Author
 
 [@Abdulkader-Safi](https://github.com/Abdulkader-Safi)
